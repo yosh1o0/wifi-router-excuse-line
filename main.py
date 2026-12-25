@@ -8,14 +8,20 @@ Draft candidates:
 
 The second candidate has a concrete culprit, but "panicked" is a human
 reaction rather than a router's deadpan logic, and the joke ends flat.
+
+Revision: the final line makes the router a stoic survivor instead of
+a panicker, stacking the interference it endured (microwave, baby
+monitor, fourteen smart bulbs) so the drop reads as a principled
+refusal, and saves the punchline for the very end: it held on through
+all of that, and let go at "per my last email."
 """
 
 import os
 from pathlib import Path
 
 LINE = (
-    "I dropped your call because your neighbor's microwave was "
-    "shouting over you and I panicked."
+    "I held your call through the microwave, the baby monitor, and "
+    "14 smart bulbs; I dropped it when you said 'per my last email.'"
 )
 
 
